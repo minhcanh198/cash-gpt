@@ -4,7 +4,7 @@ Trợ lý ví tiền thông minh — ghi chép thu chi, theo dõi ngân sách, t
 
 ## Features
 
-- **Ghi chép thu chi** — nhắn tin để thêm giao dịch, không cần form nhập tay
+- **Ghi chép thu chi** — dùng ngôn ngữ đời thường để thêm giao dịch
 - **Phân tích chi tiêu** — báo cáo theo tháng, danh mục, xu hướng
 - **Ngân sách** — đặt giới hạn chi tiêu, cảnh báo khi vượt ngưỡng
 - **Ví nhóm** — quản lý chi tiêu chung cho nhóm bạn bè / gia đình
