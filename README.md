@@ -1,6 +1,12 @@
 # CashGPT
 
-Trợ lý ví tiền thông minh — ghi chép thu chi, theo dõi ngân sách, tư vấn tài chính qua hội thoại tự nhiên. Chạy trên GreenNode AgentBase.
+![CashGPT](static/thumbnail.svg)
+
+Hầu hết người đi làm biết mình tiêu nhiều, nhưng không rõ tiêu vào đâu — vì ghi chép thủ công quá mất công và các app quản lý chi tiêu truyền thống đòi hỏi thao tác phức tạp để duy trì thói quen.
+
+CashGPT dành cho người đi làm muốn kiểm soát tài chính cá nhân mà không mất thời gian. Thay vì mở app, tìm đúng danh mục, điền form — người dùng chỉ cần nhắn tin như nhắn cho bạn bè: *"vừa ăn trưa 65k"*, *"cuối tháng còn bao nhiêu?"*, *"tháng này tôi tiêu nhiều nhất vào đâu?"*.
+
+Agent tự hiểu ngữ cảnh, ghi nhận giao dịch, phân tích xu hướng, và đưa ra lời khuyên — tất cả qua hội thoại tự nhiên, không cần thao tác thủ công. Kết quả: người dùng nắm được bức tranh tài chính của mình mà không cần thay đổi thói quen hàng ngày.
 
 ## Features
 

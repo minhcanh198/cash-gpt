@@ -1,0 +1,92 @@
+<svg width="100%" viewBox="0 0 680 383" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>CashGPT thumbnail</title>
+  <desc>CashGPT - Trợ lý ví tiền thông minh, 16:9 thumbnail</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #0F1B2D; }
+      .card { fill: #162234; }
+      .txt-w { fill: #F0F4FA; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .txt-m { fill: #8FA8C8; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .txt-s { fill: #5C7A99; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .bubble-user { fill: #1A6FD4; }
+      .bubble-bot  { fill: #1E2E44; }
+    </style>
+    <pattern id="dots" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.2" fill="#8FA8C8"/>
+    </pattern>
+  </defs>
+
+  <rect width="680" height="383" class="bg"/>
+  <rect width="680" height="383" fill="url(#dots)" opacity="0.06"/>
+  <ellipse cx="120" cy="200" rx="140" ry="120" fill="#1A6FD4" opacity="0.07"/>
+  <ellipse cx="580" cy="180" rx="110" ry="100" fill="#1D9E75" opacity="0.07"/>
+
+  <!-- Chat card -->
+  <rect x="40" y="52" width="360" height="280" rx="16" fill="#162234" stroke="#1E3553" stroke-width="0.8"/>
+  <rect x="40" y="52" width="360" height="48" rx="16" fill="#1A2B44"/>
+  <rect x="40" y="80" width="360" height="20" fill="#1A2B44"/>
+  <circle cx="71" cy="76" r="14" fill="#1A6FD4"/>
+  <text x="71" y="81" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="12" font-weight="500" fill="#E6F1FB">C</text>
+  <text x="93" y="72" font-family="ui-sans-serif,sans-serif" font-size="13" font-weight="500" fill="#F0F4FA">CashGPT</text>
+  <text x="93" y="86" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#5C7A99">Trợ lý ví tiền thông minh</text>
+  <circle cx="83" cy="60" r="4" fill="#1D9E75"/>
+
+  <rect x="210" y="118" width="168" height="32" rx="10" fill="#1A6FD4"/>
+  <text x="294" y="138" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#E6F1FB">vừa ăn trưa 65k ☕</text>
+
+  <rect x="52" y="162" width="220" height="44" rx="10" fill="#1E2E44" stroke="#1E3553" stroke-width="0.5"/>
+  <text x="66" y="179" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Đã ghi nhận</text>
+  <text x="66" y="196" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#F0F4FA">Ăn uống · -65.000 đ</text>
+
+  <rect x="218" y="220" width="160" height="32" rx="10" fill="#1A6FD4"/>
+  <text x="298" y="240" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#E6F1FB">tháng này còn bao nhiêu?</text>
+
+  <rect x="52" y="264" width="238" height="56" rx="10" fill="#1E2E44" stroke="#1E3553" stroke-width="0.5"/>
+  <text x="66" y="281" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Còn dư tháng này</text>
+  <text x="66" y="298" font-family="ui-sans-serif,sans-serif" font-size="15" font-weight="500" fill="#1D9E75">3.240.000 đ</text>
+  <text x="66" y="312" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#5C7A99">Chi 1.76M / ngân sách 5M</text>
+
+  <!-- Stats card -->
+  <rect x="424" y="52" width="216" height="130" rx="14" fill="#162234" stroke="#1E3553" stroke-width="0.8"/>
+  <text x="444" y="78" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#5C7A99">Chi tiêu tháng 6</text>
+  <text x="444" y="104" font-family="ui-sans-serif,sans-serif" font-size="26" font-weight="500" fill="#F0F4FA">1.76M đ</text>
+  <text x="444" y="122" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#1D9E75">↓ 12% so với tháng trước</text>
+  <rect x="444" y="136" width="176" height="6" rx="3" fill="#1E2E44"/>
+  <rect x="444" y="136" width="62" height="6" rx="3" fill="#1A6FD4"/>
+
+  <!-- Category card -->
+  <rect x="424" y="198" width="216" height="134" rx="14" fill="#162234" stroke="#1E3553" stroke-width="0.8"/>
+  <text x="444" y="222" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#5C7A99">Theo danh mục</text>
+
+  <rect x="444" y="232" width="10" height="10" rx="2" fill="#1A6FD4"/>
+  <text x="460" y="242" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Ăn uống</text>
+  <text x="618" y="242" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#F0F4FA">680k</text>
+  <rect x="444" y="246" width="156" height="3" rx="2" fill="#1E2E44"/>
+  <rect x="444" y="246" width="98" height="3" rx="2" fill="#1A6FD4" opacity="0.6"/>
+
+  <rect x="444" y="258" width="10" height="10" rx="2" fill="#1D9E75"/>
+  <text x="460" y="268" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Di chuyển</text>
+  <text x="618" y="268" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#F0F4FA">420k</text>
+  <rect x="444" y="272" width="156" height="3" rx="2" fill="#1E2E44"/>
+  <rect x="444" y="272" width="60" height="3" rx="2" fill="#1D9E75" opacity="0.6"/>
+
+  <rect x="444" y="284" width="10" height="10" rx="2" fill="#BA7517"/>
+  <text x="460" y="294" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Mua sắm</text>
+  <text x="618" y="294" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#F0F4FA">310k</text>
+  <rect x="444" y="298" width="156" height="3" rx="2" fill="#1E2E44"/>
+  <rect x="444" y="298" width="44" height="3" rx="2" fill="#BA7517" opacity="0.6"/>
+
+  <rect x="444" y="310" width="10" height="10" rx="2" fill="#533AB7"/>
+  <text x="460" y="320" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8FA8C8">Khác</text>
+  <text x="618" y="320" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#F0F4FA">350k</text>
+  <rect x="444" y="324" width="156" height="3" rx="2" fill="#1E2E44"/>
+  <rect x="444" y="324" width="50" height="3" rx="2" fill="#533AB7" opacity="0.6"/>
+
+  <!-- Footer -->
+  <rect x="40" y="346" width="600" height="1" fill="#1E3553"/>
+  <circle cx="57" cy="366" r="10" fill="#1A6FD4"/>
+  <text x="57" y="371" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" font-weight="500" fill="#E6F1FB">$</text>
+  <text x="74" y="371" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="500" fill="#F0F4FA">CashGPT</text>
+  <text x="148" y="371" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#5C7A99">Trợ lý ví tiền thông minh · GreenNode AgentBase</text>
+</svg>
